@@ -1,12 +1,4 @@
 """
-Summary table, RMSE and the headline figure for the SMD study.
-
-Reuses the data preparation and model from smd_pipeline.py unchanged, then
-reports random-split vs leave-one-station-out results for the weather-only
-model, plus the 2018 drought check at the withheld Moore Park station.
-
-Usage:
-    python code/make_summary.py --data-dir ./data --out-dir ./output
 """
 
 import argparse
